@@ -6,6 +6,7 @@
 [![Challenge Track](https://img.shields.io/badge/InnovateHER-Women's%20Health%20%26%20Wellness-78977D)](#5-challenge-track)
 
 **Live website:** https://innovateher-herseason.vercel.app/  
+**Demo video:** https://youtu.be/Kf5FsBFjULk  
 **Source code:** https://github.com/khyuannn/innovateHER-HERSeason
 
 HERSeason is a women's midlife health education and family-awareness web application designed primarily for women aged 50 and above, as well as their families and caregivers. It provides a welcoming space to learn about menopause, bladder and bowel health, pelvic well-being, and emotional well-being, while helping families understand how to offer respectful and practical support.
